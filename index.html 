@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TruCaseWork | The PI Subcontract Marketplace</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f6f1;
+  color: #1e1a14;
+  text-align: center;
+}
+
+.container {
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+button {
+  background: #b8922a;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <h1>TruCaseWork</h1>
+  <p>The PI marketplace built on trust.</p>
+  <p>Connecting investigators, attorneys, and firms.</p>
+  <button>Join the Waitlist</button>
+</div>
+
+</body>
+</html>
